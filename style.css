@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0F172A;
+  color: #F1F5F9;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+header {
+  background: rgba(15,23,42,0.9);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+
+
+header h1 { color: #38BDF8; margin: 0; }
+nav a {
+  color: #F1F5F9;
+  text-decoration: none;
+  margin-left: 10px;
+  transition: color 0.3s;
+  padding-right: 50px;
+}
+nav a:hover { color: #FACC15; }
+
+/* Sections */
+section {
+  padding: 100px 50px;
+  max-width: 1000px;
+  margin: auto;
+  border-bottom: 1px solid #1E293B;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #38BDF8;
+  font-size: 2rem;
+}
+.center-text {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  border-bottom: none;
+}
+.hero img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(0,0,0,.2);
+  margin-bottom: 20px;
+}
+.hero h2 { font-size: 2.5rem; margin: 10px 0; }
+.hero p { color: #94A3B8; margin-bottom: 20px; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background: #38BDF8;
+  color: #0F172A;
+  font-weight: bold;
+  transition: 0.3s;
+  text-decoration: none;
+}
+.btn:hover { background: #FACC15; }
+
+/* Cards */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #1E293B;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.2);
+  transition: transform 0.3s;
+}
+.card:hover { transform: translateY(-8px); }
+.card h3 { margin-top: 0; color: #FACC15; }
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1E293B;
+  color: #94A3B8;
+  margin-top: 50px;
+}
